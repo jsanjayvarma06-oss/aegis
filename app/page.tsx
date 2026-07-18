@@ -1,65 +1,11 @@
-import Image from "next/image";
+import { ArrowRight, CheckCircle2, Play, ShieldCheck } from "lucide-react";
+import { AgentComparison } from "../components/agent-comparison";
+import { AmbientBackground } from "../components/ambient-background";
+import { ArchitectureFlow } from "../components/architecture-flow";
+import { FeatureCards } from "../components/feature-cards";
+import { HeroDashboard } from "../components/hero-dashboard";
+import { MotionReveal } from "../components/motion-reveal";
+import { SiteFooter } from "../components/site-footer";
+import { SiteHeader } from "../components/site-header";
 
-export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
-}
+export default function Home() { return <main id="top" className="overflow-hidden bg-[#07090e] text-white"><div className="relative isolate"><AmbientBackground /><SiteHeader /><section aria-labelledby="hero-heading" className="mx-auto flex min-h-[790px] max-w-7xl flex-col items-center justify-center px-6 pb-20 pt-32 text-center lg:px-8"><MotionReveal><p className="inline-flex items-center gap-2 rounded-full border border-cyan-300/15 bg-cyan-300/[.07] px-3 py-1.5 text-xs font-medium text-cyan-100"><ShieldCheck className="size-3.5" /> Built for Agentic AI</p></MotionReveal><MotionReveal delay={.08}><h1 id="hero-heading" className="mt-7 max-w-4xl text-5xl font-semibold tracking-[-.055em] text-white sm:text-6xl lg:text-7xl">The Security Layer<br /><span className="text-zinc-400">for AI Agents</span></h1></MotionReveal><MotionReveal delay={.18}><p className="mt-7 max-w-xl text-base leading-7 text-zinc-400 sm:text-lg">Permission-aware AI that explains every action before execution.</p></MotionReveal><MotionReveal delay={.28}><div className="mt-9 flex flex-col gap-3 sm:flex-row"><a href="#get-started" className="group inline-flex items-center justify-center gap-2 rounded-full bg-white px-5 py-3 text-sm font-medium text-[#0b0e14] outline-none transition duration-200 hover:-translate-y-px hover:bg-cyan-50 hover:shadow-[0_0_26px_rgba(255,255,255,.22)] focus-visible:ring-2 focus-visible:ring-cyan-200">Try Aegis <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" /></a><a href="#architecture" className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[.04] px-5 py-3 text-sm font-medium text-white outline-none transition duration-200 hover:-translate-y-px hover:border-white/25 hover:bg-white/[.09] focus-visible:ring-2 focus-visible:ring-cyan-200"><Play className="size-3.5 fill-current" /> Watch Workflow</a></div></MotionReveal><HeroDashboard /><p className="mt-5 flex items-center gap-2 text-xs text-zinc-500"><span className="size-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_currentColor]" /> Every action is evaluated before it executes.</p></section></div><FeatureCards /><AgentComparison /><ArchitectureFlow /><section id="security" aria-labelledby="security-heading" className="mx-auto max-w-7xl px-6 py-24 lg:px-8 lg:py-32"><div className="grid gap-12 rounded-3xl border border-white/[.09] bg-gradient-to-br from-white/[.06] to-white/[.015] p-8 shadow-2xl shadow-black/15 sm:p-12 lg:grid-cols-2 lg:p-16"><MotionReveal><p className="text-sm font-medium text-cyan-300">Least privilege by default</p><h2 id="security-heading" className="mt-4 max-w-md text-3xl font-semibold tracking-tight text-white sm:text-4xl">Grant the minimum access. Keep control of the maximum impact.</h2></MotionReveal><MotionReveal delay={.12} className="self-center"><p className="max-w-lg leading-7 text-zinc-400">Least privilege means an agent only receives the exact permission it needs, for the exact action it needs, at the exact moment it needs it. Aegis turns that principle into an enforceable decision before execution—not a policy document after the fact.</p><div className="mt-7 flex items-center gap-3 text-sm text-zinc-300"><CheckCircle2 className="size-5 text-cyan-300" /> Explainable decisions, not blind trust.</div></MotionReveal></div></section><SiteFooter /></main>; }
