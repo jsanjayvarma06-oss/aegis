@@ -1,0 +1,2 @@
+import type { ReactNode } from "react";
+export function DashboardCard({ children, className = "" }: { children: ReactNode; className?: string }) { return <section className={`rounded-2xl border border-white/[.09] bg-[linear-gradient(135deg,rgba(255,255,255,.055),rgba(255,255,255,.02))] p-5 shadow-[0_16px_45px_rgba(0,0,0,.2),inset_0_1px_rgba(255,255,255,.04)] transition duration-300 hover:border-white/[.14] hover:shadow-[0_20px_55px_rgba(0,0,0,.28)] ${className}`}>{children}</section>; }
